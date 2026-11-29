@@ -50,6 +50,10 @@ Provided by CharmCore: the `Debug.DebugMode` setting (off by default) places the
 - Not verified in game: the whole effect (see the QA battery). In particular that `PhysGrabber.grabbed` is true on the host for remote players (read from `PhysGrabObject.GrabLinkRPC`), that Harmony can patch the coroutine `MoveNext`, and that nothing else inside those host windows asks to release a carrier (UnityEvents such as `onImpactAny`).
 - Other releases can still drop the object after a shove: the distance release and a destroyed object.
 
+## Held description
+
+`StaplerCharm.Description` returns `Domain/FastenerText.Describe`; CharmCore shows it while the valuable is held. Needs a CharmCore build that has `Charm.Description`.
+
 ## Runtime hygiene
 
 Reviewed against `RepoKit/references/runtime-hygiene.md`.

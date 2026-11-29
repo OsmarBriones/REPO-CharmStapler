@@ -10,6 +10,8 @@ Fastener: hits and shoves cannot make you drop what you hold.
 2. While it stays in your pocket, hits on the thing you are holding and shoves from other players can no longer knock it out of your hands. Each time the Stapler saves your grip, it loses a little of its value.
 3. Take the valuable out of the pocket and the power stops.
 
+Not sure what it does? Hold the Stapler and a short description appears at the bottom of the screen.
+
 ## Features
 
 - **Fastener:** hits on the object you hold, hard knocks and shoves cannot make you let go of it. Letting go on purpose, running out of stamina, dying and monsters that grab things still work as usual. Climbing is not affected.

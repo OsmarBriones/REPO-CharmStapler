@@ -15,6 +15,8 @@ namespace CharmStapler
 			EnableBlocking = AddSetting("EnableBlocking", 1f, 0f, 1f, "1 lets the Stapler stop hits and shoves from making you drop what you hold, 0 switches that off (a safety switch). The host's choice applies to everyone.");
 		}
 
+		public override string? Description => FastenerText.Describe(BlockingEnabled);
+
 		/// <summary>Per-player wear records of the current level; cleared when the level ends.</summary>
 		internal WearThrottle Throttle { get; } = new WearThrottle();
 
